@@ -1,0 +1,62 @@
+[
+  {
+    "title": "1984",
+    "short_summary": "Distopie despre control social, propagandă și libertate limitată; Winston încearcă să reziste sistemului.",
+    "full_summary": "Roman distopic al lui George Orwell despre un stat totalitar supravegheat de „Big Brother”. Gândirea liberă este crimă; Winston Smith se revoltă în căutarea adevărului și a libertății, descoperind mecanismele manipulării și consecințele rezistenței.",
+    "themes": ["libertate", "control social", "politică", "distopie"]
+  },
+  {
+    "title": "The Hobbit",
+    "short_summary": "Bilbo pornește într-o aventură cu piticii ca să recupereze comoara păzită de Smaug; descoperă curajul interior.",
+    "full_summary": "Bilbo Baggins, hobbit comod, e recrutat într-o misiune pentru a recupera comoara piticilor de la dragonul Smaug. Pe drum trece prin încercări, legând prietenii și învățând să-și depășească limitele. O călătorie plină de creaturi fantastice și umor cald.",
+    "themes": ["prietenie", "aventură", "fantezie", "curaj"]
+  },
+  {
+    "title": "Dune",
+    "short_summary": "Pe Arrakis, Paul Atreides navighează intrigi politice și ecologie deșertică; destinul și mesianismul se împletesc.",
+    "full_summary": "Saga SF despre familii nobiliare ce luptă pentru controlul mirodeniei. Paul Atreides devine lider printre fremeni, combinând strategie, viziune și mit pentru a schimba soarta Arrakisului și a imperiului.",
+    "themes": ["politică", "ecologie", "putere", "destin", "SF"]
+  },
+  {
+    "title": "To Kill a Mockingbird",
+    "short_summary": "Copilărie în Sudul american; Atticus Finch apără un nevinovat; lecții despre prejudecăți și empatie.",
+    "full_summary": "Narat din perspectiva lui Scout, romanul explorează rasismul, justiția și compasiunea. Atticus Finch apără un bărbat de culoare acuzat pe nedrept, oferind copiilor o busolă morală într-o comunitate divizată.",
+    "themes": ["justiție", "rasism", "familie", "empatie"]
+  },
+  {
+    "title": "The Book Thief",
+    "short_summary": "Germania nazistă; Liesel fură cărți și le împarte cu alții, găsind sens în cuvinte în vremuri întunecate.",
+    "full_summary": "Moartea povestitor descrie viața lui Liesel, care descoperă puterea salvatoare a literaturii. Cărțile devin adăpost emoțional pentru ea și cei din jur, în ciuda pericolelor războiului.",
+    "themes": ["război", "prietenie", "cuvinte", "istoric"]
+  },
+  {
+    "title": "The Kite Runner",
+    "short_summary": "Prieteni trădați în Kabul; vinovăție, expiere și reconciliere pe fundalul istoriei Afganistanului.",
+    "full_summary": "Amir își confruntă trădarea din copilărie față de Hassan. Drumul către iertare îl poartă înapoi în Afganistanul marcat de război, unde caută o formă de reparare și curaj.",
+    "themes": ["prietenie", "vină", "război", "familie"]
+  },
+  {
+    "title": "The Fellowship of the Ring",
+    "short_summary": "O frăție pornește să distrugă Inelul; loialitate, sacrificiu și forțe ale întunericului.",
+    "full_summary": "Frodo moștenește Inelul și, alături de o frăție diversă, străbate lumi primejdioase. Tema puterii corupătoare și a prieteniei definește călătoria lor.",
+    "themes": ["prietenie", "fantezie", "aventură", "sacrificiu"]
+  },
+  {
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "short_summary": "Un băiat descoperă lumea magiei, prieteni noi și un destin legat de un întuneric vechi.",
+    "full_summary": "Harry intră la Hogwarts, învață despre trecutul său și înfruntă primele încercări. Prieteniile și curajul devin scut împotriva răului renăscut.",
+    "themes": ["magie", "prietenie", "curaj", "coming-of-age"]
+  },
+  {
+    "title": "The Great Gatsby",
+    "short_summary": "Visul american, iubire și iluzii; petreceri strălucitoare ascund goluri morale.",
+    "full_summary": "Nick Carraway relatează povestea enigmaticului Gatsby și a obsesiei pentru Daisy. Romanul demantelază mirajul prosperității fără scrupule.",
+    "themes": ["iubire", "moralitate", "societate", "american dream"]
+  },
+  {
+    "title": "The Name of the Wind",
+    "short_summary": "Kvothe își povestește viața: talent, muzică, magie și căutarea adevărului.",
+    "full_summary": "Un menestrel genial relatează cum a devenit o legendă: universitate, artă simpatică, pierderi și misterul Chandrianilor.",
+    "themes": ["magie", "aventură", "identitate", "muzică"]
+  }
+]
