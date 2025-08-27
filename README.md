@@ -27,7 +27,7 @@ This indexes the book summaries from `data/book_summaries.json` into ChromaDB.
 
 After ingestion is complete, run the chatbot using the CLI application:
 ```
-python main.py
+python rag/main.py
 ```
 The chatbot retrieves recommendations from the vector store, validates the input and output (using moderation tools), and utilizes GPT to generate recommendations along with detailed summaries. Additionally, the output is converted to speech for enhanced accessibility.
 
@@ -50,4 +50,4 @@ Try these queries:
 - `rag/tts.py` – Text-to-speech functionality.
 - `rag/moderation.py` – Input and output moderation utilities.
 - `rag/rag_core.py` – Core logic for vector retrieval and chatbot interaction.
-- `main.py` – CLI entry point for running the chatbot.
+- `rag/main.py` – CLI entry point for running the chatbot.

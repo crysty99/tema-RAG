@@ -13,7 +13,7 @@ def main():
         print(f"\nAsistent: {ans}")
 
         try:
-            audio_path = save_tts(ans, out_path="rag/output/recommendation.mp3", voice="alloy", response_format="mp3", streaming=True)
+            audio_path = save_tts(ans, out_path="output/recommendation.mp3", voice="alloy", response_format="mp3", streaming=True)
             print(f"[TTS] Audio salvat la: {audio_path}")
         except Exception as e:
             print(f"[TTS] Nu am putut genera audio: {e}")
